@@ -27,6 +27,29 @@ python3 scripts/conferir.py kit/exemplos/ficha.json
 
 El ejemplo empieza incompleto y devuelve `invalida` (código 2). Abre `kit/exemplos/ficha.json` en un editor: completa el modelo y los campos, y marca las evidencias solo después de verificarlas. `revisar` (código 1) indica que hay algo pendiente; `ficha-conferida` (código 0) indica coherencia declarada, no una certificación. Aún hay que leer los avisos. En Windows, `py` puede sustituir a `python3`.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos, y el verificador no cobra por uso. Para el ejercicio, usas la IA que elijas: en tu dispositivo, sin cobro por pregunta, o en un servicio, que puede exigir suscripción o cobrar por uso. Un servidor alquilado es un gasto aparte. Consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Responde el ejercicio y revisa el resultado en la aplicación que elijas. En un servicio por suscripción, consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** El verificador en Python lee tu ficha en la computadora y señala errores y pendientes. No usa internet ni IA.
+
+## Qué incluye el kit
+
+Este kit te ayuda a decidir dónde se ejecuta la IA, a qué puede acceder y cómo verificar la respuesta antes de usar datos reales de tu trabajo. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Ficha de decisiones](kit/exemplos/ficha.json)**: registra la tarea, el tipo de dato, dónde se ejecuta la IA, el modelo, los accesos, quién revisa y lo que ya verificaste.
+- **[Verificador de la ficha](scripts/conferir.py)**: lee la ficha en tu computadora y muestra errores, pendientes y avisos. No prueba la IA ni demuestra privacidad.
+- **[Ejercicio con una respuesta conocida](kit/exemplos/relatorio-ficticio.md)**: trae ingresos y gastos de una empresa inventada, con las cuentas correctas para comparar con la respuesta de tu IA.
+- **[Prompt de revisión](kit/prompts/revisor.md)**: pide que la IA rehaga las cuentas, separe hechos de opiniones y termine con aprobado, corregir o no concluyente.
+
+**Qué más incluye**
+
+- **[Análisis para leer antes de decidir (en portugués)](docs/ANALISE.md)**: explica por qué menos rechazos no es lo mismo que privacidad y qué cambia entre IA local, servidor alquilado y nube.
+- **[Pruebas del verificador](tests/test_conferir.py)**: comprueba, en nueve casos, si el programa reacciona bien ante fichas completas, incompletas o con respuestas inválidas.
+
 ## El proceso, de principio a fin
 
 1. Lee el [análisis](../../docs/ANALISE.md) y elige lo que necesitas.
